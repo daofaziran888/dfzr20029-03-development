@@ -18,8 +18,10 @@
 </section>
 <section id="result" hidden>
   <h2>本条判断</h2>
+  <p id="case-no"></p>
   <p id="prediction"></p>
   <p id="example"></p>
+  <p id="review-target"></p>
   <form id="review">
     <label>人工确认的主题<select id="label"></select></label
     ><button>保存复核</button>
@@ -27,6 +29,11 @@
 </section>
 <section>
   <h2>近期反馈</h2>
+  <div class="controls">
+    <button id="retry-recent" type="button" class="secondary">重试加载列表</button>
+    <button id="refresh-recent" type="button" class="secondary">刷新列表</button>
+  </div>
+  <output id="recent-error" class="error" aria-live="polite"></output>
   <div id="items"></div>
 </section>
 </main><script type="module" src="./main.js"></script></body></html>
